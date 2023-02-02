@@ -1,13 +1,17 @@
 **Block_ADS_Trackers**
+
 https://raw.githubusercontent.com/Joshi-Jhon23/Block-Domains/main/Block_ADS_Trackers.txt
 
 **Block_Ads_Taboola**
+
 https://raw.githubusercontent.com/Joshi-Jhon23/Block-Domains/main/Block_Ads_Taboola.txt
 
 **Block_Android_Tracking**
+
 https://raw.githubusercontent.com/Joshi-Jhon23/Block-Domains/main/Block_Android_Tracking.txt
 
 **Block_Audio_Streaming**
+
 https://raw.githubusercontent.com/Joshi-Jhon23/Block-Domains/main/Block_Audio_Streaming.txt
 
 **Block_Cloud_Storage_Drives**
