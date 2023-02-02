@@ -14,8 +14,10 @@ Login to your Pi-Hole
 * After adding all the adlists - Navigate to **TOOLS** and select **Update Gravity** - Click on **Update**
 * DONE
 
-Pi-hole: https://discourse.pi-hole.net/t/how-do-i-add-additional-block-lists-to-pi-hole/259
 
-Requirements
 
-Pi-hole: https://pi-hole.net/
+**My Setup**
+
+* Proxmox (VM)
+* Ubuntu VM - with Pi-Hole
+* Cloudflare Zero Trust as second layer Blocking DNS tool for Pihole
